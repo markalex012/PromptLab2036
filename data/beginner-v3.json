@@ -1,0 +1,1112 @@
+[
+  {
+    "id": "B01",
+    "competency": "fundamentals",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "AI suggests a shop that does not exist. What now?",
+        "options": [
+          "Check a map or official listing",
+          "Ask for a longer description",
+          "Trust the confident wording",
+          "Send AI to buy the bread"
+        ]
+      },
+      "ru": {
+        "stem": "ИИ предложил несуществующий магазин. Что делать?",
+        "options": [
+          "Проверить карту или официальный список",
+          "Попросить описание подлиннее",
+          "Довериться уверенному тону",
+          "Послать ИИ за хлебом"
+        ]
+      },
+      "he": {
+        "stem": "ה-AI הציע חנות שאינה קיימת. מה לעשות?",
+        "options": [
+          "לבדוק במפה או באתר רשמי",
+          "לבקש תיאור ארוך יותר",
+          "לסמוך על הניסוח הבטוח",
+          "לשלוח את ה-AI לקנות לחם"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B02",
+    "competency": "fundamentals",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You need a current bus timetable. What matters?",
+        "options": [
+          "Check the operator's current timetable",
+          "Ask AI to sound certain",
+          "Ask for a prettier timetable",
+          "Ask the bus to wait for AI"
+        ]
+      },
+      "ru": {
+        "stem": "Нужно актуальное расписание автобуса. Что важно?",
+        "options": [
+          "Проверить расписание перевозчика",
+          "Попросить ИИ быть увереннее",
+          "Попросить красивую таблицу",
+          "Попросить автобус подождать ИИ"
+        ]
+      },
+      "he": {
+        "stem": "צריך לוח זמנים עדכני לאוטובוס. מה חשוב?",
+        "options": [
+          "לבדוק את לוח הזמנים של המפעיל",
+          "לבקש מה-AI ביטחון רב יותר",
+          "לבקש טבלה יפה יותר",
+          "לבקש מהאוטובוס לחכות ל-AI"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B03",
+    "competency": "fundamentals",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "AI gives two different answers to a fact question. What next?",
+        "options": [
+          "Check reliable evidence",
+          "Choose the shorter answer",
+          "Choose the first answer",
+          "Hold a talent contest for answers"
+        ]
+      },
+      "ru": {
+        "stem": "ИИ дал два разных ответа на вопрос о факте. Что дальше?",
+        "options": [
+          "Проверить надёжные источники",
+          "Выбрать короткий ответ",
+          "Выбрать первый ответ",
+          "Устроить конкурс талантов ответов"
+        ]
+      },
+      "he": {
+        "stem": "ה-AI נתן שתי תשובות שונות לשאלה עובדתית. מה עכשיו?",
+        "options": [
+          "לבדוק מקורות אמינים",
+          "לבחור בתשובה הקצרה",
+          "לבחור בתשובה הראשונה",
+          "לערוך תחרות כישרונות לתשובות"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B04",
+    "competency": "personalization",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You always prefer short explanations. Where should this preference go?",
+        "options": [
+          "Persistent preferences if supported",
+          "Only in a shopping list",
+          "In the title of one chat",
+          "On a refrigerator magnet for AI"
+        ]
+      },
+      "ru": {
+        "stem": "Ты всегда предпочитаешь краткие объяснения. Где это указать?",
+        "options": [
+          "В постоянных настройках, если доступны",
+          "Только в списке покупок",
+          "В названии одного чата",
+          "На магнитике для холодильника ИИ"
+        ]
+      },
+      "he": {
+        "stem": "אתם מעדיפים תמיד הסברים קצרים. היכן לציין זאת?",
+        "options": [
+          "בהעדפות קבועות אם הן זמינות",
+          "רק ברשימת קניות",
+          "בכותרת שיחה אחת",
+          "על מגנט למקרר של ה-AI"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B05",
+    "competency": "personalization",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You usually read Hebrew but need one English letter. What should you do?",
+        "options": [
+          "Specify English for this task",
+          "Change every permanent preference",
+          "Leave the language unspecified",
+          "Teach the keyboard to speak"
+        ]
+      },
+      "ru": {
+        "stem": "Обычно ты читаешь на иврите, но нужно письмо на английском. Что делать?",
+        "options": [
+          "Указать английский для этой задачи",
+          "Изменить все постоянные настройки",
+          "Не указывать язык",
+          "Научить клавиатуру разговаривать"
+        ]
+      },
+      "he": {
+        "stem": "בדרך כלל אתם קוראים בעברית אך צריכים מכתב באנגלית. מה לעשות?",
+        "options": [
+          "לציין אנגלית למשימה זו",
+          "לשנות את כל ההעדפות הקבועות",
+          "לא לציין שפה",
+          "ללמד את המקלדת לדבר"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B06",
+    "competency": "personalization",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Which detail should not be saved as a preference?",
+        "options": [
+          "Your bank password",
+          "Preferred language",
+          "Preferred explanation length",
+          "Your cat's opinion of AI"
+        ]
+      },
+      "ru": {
+        "stem": "Что не следует сохранять в настройках?",
+        "options": [
+          "Пароль от банка",
+          "Предпочитаемый язык",
+          "Желаемую длину объяснений",
+          "Мнение кота об ИИ"
+        ]
+      },
+      "he": {
+        "stem": "מה לא כדאי לשמור בהעדפות?",
+        "options": [
+          "סיסמת הבנק",
+          "שפה מועדפת",
+          "אורך הסבר מועדף",
+          "דעת החתול על AI"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B07",
+    "competency": "golden",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Which prompt best plans dinner?",
+        "options": [
+          "Dinner for two with eggs and rice in 20 minutes",
+          "Make dinner",
+          "Suggest a popular meal",
+          "Teleport a pizza"
+        ]
+      },
+      "ru": {
+        "stem": "Какой промпт лучше для планирования ужина?",
+        "options": [
+          "Ужин на двоих из яиц и риса за 20 минут",
+          "Приготовь ужин",
+          "Предложи популярное блюдо",
+          "Телепортируй пиццу"
+        ]
+      },
+      "he": {
+        "stem": "איזה פרומפט מתאים לתכנון ארוחת ערב?",
+        "options": [
+          "ארוחה לשניים מביצים ואורז תוך 20 דקות",
+          "הכן ארוחת ערב",
+          "הצע מנה פופולרית",
+          "שגר פיצה בטלפורטציה"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B08",
+    "competency": "golden",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You need a weekend plan under $100. What should you include?",
+        "options": [
+          "Budget, location and interests",
+          "Only the word weekend",
+          "Only a destination",
+          "A suitcase full of imaginary money"
+        ]
+      },
+      "ru": {
+        "stem": "Нужен план выходных до 100 долларов. Что указать?",
+        "options": [
+          "Бюджет, место и интересы",
+          "Только слово выходные",
+          "Только место назначения",
+          "Чемодан воображаемых денег"
+        ]
+      },
+      "he": {
+        "stem": "צריך תוכנית לסוף שבוע עד 100 דולר. מה לציין?",
+        "options": [
+          "תקציב, מקום ותחומי עניין",
+          "רק את המילים סוף שבוע",
+          "רק יעד",
+          "מזוודה של כסף דמיוני"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B09",
+    "competency": "golden",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You want a birthday message for a child. What helps most?",
+        "options": [
+          "Age, relationship and desired length",
+          "Only the child's name",
+          "Only the date",
+          "Ask AI to blow out the candles"
+        ]
+      },
+      "ru": {
+        "stem": "Нужно поздравление ребёнку. Что полезнее указать?",
+        "options": [
+          "Возраст, отношения и желаемую длину",
+          "Только имя ребёнка",
+          "Только дату",
+          "Попросить ИИ задуть свечи"
+        ]
+      },
+      "he": {
+        "stem": "צריך ברכה לילד. מה הכי יעזור?",
+        "options": [
+          "גיל, קשר ואורך רצוי",
+          "רק שם הילד",
+          "רק תאריך",
+          "לבקש מה-AI לכבות נרות"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B10",
+    "competency": "formats",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Compare three hotel offers. Which format helps?",
+        "options": [
+          "Table with price and facilities",
+          "One long paragraph",
+          "A rhyming summary",
+          "A hotel beauty contest"
+        ]
+      },
+      "ru": {
+        "stem": "Сравниваем три отеля. Какой формат удобнее?",
+        "options": [
+          "Таблица цен и удобств",
+          "Один длинный абзац",
+          "Рифмованное резюме",
+          "Конкурс красоты отелей"
+        ]
+      },
+      "he": {
+        "stem": "משווים שלושה מלונות. איזה פורמט נוח?",
+        "options": [
+          "טבלה עם מחיר ומתקנים",
+          "פסקה ארוכה אחת",
+          "סיכום בחרוזים",
+          "תחרות יופי למלונות"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B11",
+    "competency": "formats",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Packing for a trip: which output is easiest to use?",
+        "options": [
+          "Checklist",
+          "Essay",
+          "Dialogue",
+          "A suitcase singing opera"
+        ]
+      },
+      "ru": {
+        "stem": "Собираем чемодан. Какой формат удобнее?",
+        "options": [
+          "Чек-лист",
+          "Эссе",
+          "Диалог",
+          "Чемодан, поющий оперу"
+        ]
+      },
+      "he": {
+        "stem": "אורזים מזוודה. איזה פורמט נוח?",
+        "options": [
+          "רשימת סימון",
+          "מאמר",
+          "דיאלוג",
+          "מזוודה ששרה אופרה"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B12",
+    "competency": "formats",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Learning a recipe: which format helps follow actions?",
+        "options": [
+          "Numbered steps",
+          "Alphabetical ingredients only",
+          "A general description",
+          "A dramatic monologue by an onion"
+        ]
+      },
+      "ru": {
+        "stem": "Изучаем рецепт. Какой формат помогает выполнять действия?",
+        "options": [
+          "Нумерованные шаги",
+          "Только ингредиенты по алфавиту",
+          "Общее описание",
+          "Драматический монолог луковицы"
+        ]
+      },
+      "he": {
+        "stem": "לומדים מתכון. איזה פורמט מסייע בביצוע?",
+        "options": [
+          "שלבים ממוספרים",
+          "רק מרכיבים לפי האלפבית",
+          "תיאור כללי",
+          "מונולוג דרמטי של בצל"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B13",
+    "competency": "tone",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Writing to a landlord about a leak. Which tone fits?",
+        "options": [
+          "Polite and firm",
+          "Playfully sarcastic",
+          "Overly apologetic",
+          "A royal decree"
+        ]
+      },
+      "ru": {
+        "stem": "Пишем хозяину квартиры о протечке. Какой тон подходит?",
+        "options": [
+          "Вежливый и настойчивый",
+          "Игриво-саркастический",
+          "Чрезмерно извиняющийся",
+          "Королевский указ"
+        ]
+      },
+      "he": {
+        "stem": "כותבים לבעל הדירה על נזילה. איזה טון מתאים?",
+        "options": [
+          "מנומס ותקיף",
+          "סרקסטי ומשועשע",
+          "מתנצל מדי",
+          "צו מלכותי"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B14",
+    "competency": "tone",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Explaining rain to a six-year-old. Which tone fits?",
+        "options": [
+          "Simple and friendly",
+          "Formal academic",
+          "Businesslike and terse",
+          "Thunder speaking Latin"
+        ]
+      },
+      "ru": {
+        "stem": "Объясняем дождь шестилетнему ребёнку. Какой тон подходит?",
+        "options": [
+          "Простой и дружелюбный",
+          "Научно-официальный",
+          "Деловой и сухой",
+          "Гром на латыни"
+        ]
+      },
+      "he": {
+        "stem": "מסבירים גשם לילד בן שש. איזה טון מתאים?",
+        "options": [
+          "פשוט וידידותי",
+          "אקדמי ורשמי",
+          "עסקי וקצר",
+          "רעם שמדבר לטינית"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B15",
+    "competency": "tone",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A friend lost a pet. What tone fits a message?",
+        "options": [
+          "Warm and sensitive",
+          "Cheerfully promotional",
+          "Strictly administrative",
+          "A sales pitch for tissues"
+        ]
+      },
+      "ru": {
+        "stem": "Друг потерял питомца. Какой тон сообщения подходит?",
+        "options": [
+          "Тёплый и деликатный",
+          "Весёлый рекламный",
+          "Строго административный",
+          "Реклама носовых платков"
+        ]
+      },
+      "he": {
+        "stem": "חבר איבד חיית מחמד. איזה טון מתאים להודעה?",
+        "options": [
+          "חם ורגיש",
+          "פרסומי ועליז",
+          "מנהלי ורשמי",
+          "פרסומת לממחטות"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B16",
+    "competency": "meta",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You cannot formulate a request for a holiday plan. What helps?",
+        "options": [
+          "Ask AI to help draft the prompt",
+          "Ask for a random holiday",
+          "Repeat the same vague request",
+          "Ask the calendar to write poetry"
+        ]
+      },
+      "ru": {
+        "stem": "Не получается сформулировать запрос для отпуска. Что поможет?",
+        "options": [
+          "Попросить ИИ составить промпт",
+          "Попросить случайный отпуск",
+          "Повторить расплывчатый запрос",
+          "Попросить календарь писать стихи"
+        ]
+      },
+      "he": {
+        "stem": "מתקשים לנסח בקשה לתכנון חופשה. מה יעזור?",
+        "options": [
+          "לבקש מה-AI לנסח פרומפט",
+          "לבקש חופשה אקראית",
+          "לחזור על בקשה מעורפלת",
+          "לבקש מהלוח לכתוב שירים"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B17",
+    "competency": "meta",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Your prompt is unclear. What can you ask AI before using it?",
+        "options": [
+          "Identify missing details and rewrite it",
+          "Make it longer without changes",
+          "Translate it into another language",
+          "Give it a fancy hat"
+        ]
+      },
+      "ru": {
+        "stem": "Промпт неясен. Что попросить ИИ сделать перед использованием?",
+        "options": [
+          "Найти недостающие детали и переписать",
+          "Удлинить без изменений",
+          "Перевести на другой язык",
+          "Надеть на него модную шляпу"
+        ]
+      },
+      "he": {
+        "stem": "הפרומפט לא ברור. מה לבקש לפני השימוש?",
+        "options": [
+          "לזהות פרטים חסרים ולנסח מחדש",
+          "להאריך ללא שינוי",
+          "לתרגם לשפה אחרת",
+          "לחבוש לו כובע אופנתי"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B18",
+    "competency": "meta",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You need a reusable prompt for invitations. What helps?",
+        "options": [
+          "Ask AI for a template with placeholders",
+          "Ask for one finished invitation",
+          "Ask for a list of guests",
+          "Hire a pigeon as secretary"
+        ]
+      },
+      "ru": {
+        "stem": "Нужен многоразовый промпт для приглашений. Что поможет?",
+        "options": [
+          "Попросить шаблон с заменяемыми полями",
+          "Попросить одно готовое приглашение",
+          "Попросить список гостей",
+          "Нанять голубя секретарём"
+        ]
+      },
+      "he": {
+        "stem": "צריך פרומפט חוזר להזמנות. מה יעזור?",
+        "options": [
+          "לבקש תבנית עם שדות להחלפה",
+          "לבקש הזמנה אחת מוכנה",
+          "לבקש רשימת אורחים",
+          "לשכור יונה כמזכירה"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B19",
+    "competency": "enhancers",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "AI gives a vague exercise plan. What instruction helps?",
+        "options": [
+          "Include duration and concrete actions",
+          "Use more adjectives",
+          "Make the title bigger",
+          "Threaten the dumbbells"
+        ]
+      },
+      "ru": {
+        "stem": "ИИ дал расплывчатый план упражнений. Что добавить?",
+        "options": [
+          "Длительность и конкретные действия",
+          "Больше прилагательных",
+          "Увеличить заголовок",
+          "Пригрозить гантелям"
+        ]
+      },
+      "he": {
+        "stem": "ה-AI נתן תוכנית אימון מעורפלת. מה להוסיף?",
+        "options": [
+          "משך ופעולות ברורות",
+          "יותר שמות תואר",
+          "כותרת גדולה יותר",
+          "לאיים על המשקולות"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B20",
+    "competency": "enhancers",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You want to understand a difficult idea. What helps?",
+        "options": [
+          "Explain with a familiar example",
+          "Repeat the definition louder",
+          "Use more technical words",
+          "Ask the idea to behave"
+        ]
+      },
+      "ru": {
+        "stem": "Нужно понять сложную идею. Что поможет?",
+        "options": [
+          "Объяснить на знакомом примере",
+          "Повторить определение громче",
+          "Добавить терминов",
+          "Попросить идею вести себя прилично"
+        ]
+      },
+      "he": {
+        "stem": "רוצים להבין רעיון מורכב. מה יעזור?",
+        "options": [
+          "להסביר בעזרת דוגמה מוכרת",
+          "לחזור על ההגדרה בקול רם",
+          "להוסיף מונחים מקצועיים",
+          "לבקש מהרעיון להתנהג יפה"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B21",
+    "competency": "enhancers",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "AI lacks details about your party. What instruction helps?",
+        "options": [
+          "Ask clarifying questions first",
+          "Guess all missing details",
+          "Write a longer plan immediately",
+          "Consult a crystal disco ball"
+        ]
+      },
+      "ru": {
+        "stem": "ИИ не хватает сведений о празднике. Что добавить?",
+        "options": [
+          "Сначала задать уточняющие вопросы",
+          "Угадать все детали",
+          "Сразу написать длинный план",
+          "Посоветоваться с хрустальным диско-шаром"
+        ]
+      },
+      "he": {
+        "stem": "חסרים ל-AI פרטים על המסיבה. מה להוסיף?",
+        "options": [
+          "לשאול תחילה שאלות הבהרה",
+          "לנחש את כל הפרטים",
+          "לכתוב מיד תוכנית ארוכה",
+          "להתייעץ עם כדור דיסקו קסום"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B22",
+    "competency": "roles",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Practicing a foreign language conversation. Which role helps?",
+        "options": [
+          "Conversation partner who corrects mistakes",
+          "Travel agent",
+          "News reader",
+          "A parrot with a diploma"
+        ]
+      },
+      "ru": {
+        "stem": "Тренируем разговор на иностранном языке. Какая роль полезна?",
+        "options": [
+          "Собеседник, исправляющий ошибки",
+          "Турагент",
+          "Диктор новостей",
+          "Попугай с дипломом"
+        ]
+      },
+      "he": {
+        "stem": "מתרגלים שיחה בשפה זרה. איזה תפקיד מתאים?",
+        "options": [
+          "שותף לשיחה שמתקן טעויות",
+          "סוכן נסיעות",
+          "קריין חדשות",
+          "תוכי עם תעודה"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B23",
+    "competency": "roles",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You want weaknesses in your plan identified. Which role helps?",
+        "options": [
+          "Critical reviewer",
+          "Enthusiastic advertiser",
+          "Storyteller",
+          "Official applause machine"
+        ]
+      },
+      "ru": {
+        "stem": "Нужно найти слабые места плана. Какая роль подходит?",
+        "options": [
+          "Критический рецензент",
+          "Восторженный рекламщик",
+          "Рассказчик",
+          "Официальная машина аплодисментов"
+        ]
+      },
+      "he": {
+        "stem": "רוצים לזהות חולשות בתוכנית. איזה תפקיד מתאים?",
+        "options": [
+          "מבקר ביקורתי",
+          "פרסומאי נלהב",
+          "מספר סיפורים",
+          "מכונת מחיאות כפיים"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B24",
+    "competency": "roles",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You want to practice a job interview. Which role fits?",
+        "options": [
+          "Interviewer asking realistic questions",
+          "Resume formatter",
+          "Motivational speaker",
+          "A chair judging your posture"
+        ]
+      },
+      "ru": {
+        "stem": "Тренируем собеседование. Какая роль подходит?",
+        "options": [
+          "Интервьюер с реалистичными вопросами",
+          "Оформитель резюме",
+          "Мотивационный оратор",
+          "Стул, оценивающий осанку"
+        ]
+      },
+      "he": {
+        "stem": "מתרגלים ראיון עבודה. איזה תפקיד מתאים?",
+        "options": [
+          "מראיין ששואל שאלות מציאותיות",
+          "מעצב קורות חיים",
+          "מרצה מוטיבציה",
+          "כיסא ששופט את היציבה"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B25",
+    "competency": "research",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "AI quotes a surprising statistic. What should you request?",
+        "options": [
+          "Original source and date, then verify",
+          "A more confident tone",
+          "A colorful chart only",
+          "A medal for the statistic"
+        ]
+      },
+      "ru": {
+        "stem": "ИИ привёл удивительную статистику. Что запросить?",
+        "options": [
+          "Первоисточник и дату, затем проверить",
+          "Более уверенный тон",
+          "Только цветной график",
+          "Медаль для статистики"
+        ]
+      },
+      "he": {
+        "stem": "ה-AI ציטט נתון מפתיע. מה לבקש?",
+        "options": [
+          "מקור ראשוני ותאריך ואז לבדוק",
+          "טון בטוח יותר",
+          "רק תרשים צבעוני",
+          "מדליה לנתון"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B26",
+    "competency": "research",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Two websites disagree about opening hours. Which source first?",
+        "options": [
+          "Current official venue information",
+          "The prettier website",
+          "The longer article",
+          "A fortune cookie"
+        ]
+      },
+      "ru": {
+        "stem": "Два сайта расходятся во времени работы. Что проверить первым?",
+        "options": [
+          "Актуальную официальную информацию заведения",
+          "Более красивый сайт",
+          "Более длинную статью",
+          "Печенье с предсказанием"
+        ]
+      },
+      "he": {
+        "stem": "שני אתרים מציגים שעות פתיחה שונות. מה לבדוק תחילה?",
+        "options": [
+          "מידע רשמי ועדכני של המקום",
+          "האתר היפה יותר",
+          "הכתבה הארוכה יותר",
+          "עוגיית מזל"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B27",
+    "competency": "research",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "AI provides a link as evidence. What next?",
+        "options": [
+          "Open it and check whether it supports the claim",
+          "Assume any link proves the claim",
+          "Count the characters in the link",
+          "Frame the link on the wall"
+        ]
+      },
+      "ru": {
+        "stem": "ИИ дал ссылку как доказательство. Что дальше?",
+        "options": [
+          "Открыть и проверить, подтверждает ли она утверждение",
+          "Считать любую ссылку доказательством",
+          "Посчитать символы ссылки",
+          "Повесить ссылку в рамке"
+        ]
+      },
+      "he": {
+        "stem": "ה-AI נתן קישור כראיה. מה עכשיו?",
+        "options": [
+          "לפתוח ולבדוק אם הוא תומך בטענה",
+          "להניח שכל קישור מוכיח טענה",
+          "לספור תווים בקישור",
+          "לתלות את הקישור במסגרת"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B28",
+    "competency": "visual",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You want to see monthly spending trends. Which visual fits?",
+        "options": [
+          "Line chart by month",
+          "Decorative photo",
+          "Random icon collection",
+          "A wallet doing gymnastics"
+        ]
+      },
+      "ru": {
+        "stem": "Нужно увидеть динамику расходов по месяцам. Что выбрать?",
+        "options": [
+          "Линейный график по месяцам",
+          "Декоративное фото",
+          "Случайный набор значков",
+          "Кошелёк, делающий гимнастику"
+        ]
+      },
+      "he": {
+        "stem": "רוצים לראות מגמת הוצאות חודשית. מה מתאים?",
+        "options": [
+          "גרף קווי לפי חודשים",
+          "תמונה דקורטיבית",
+          "אוסף סמלים אקראי",
+          "ארנק שעושה התעמלות"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B29",
+    "competency": "visual",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You want an image of a cozy reading corner. What helps?",
+        "options": [
+          "Describe furniture, lighting and style",
+          "Say only beautiful",
+          "Specify file name only",
+          "Ask the sofa to take a selfie"
+        ]
+      },
+      "ru": {
+        "stem": "Нужно изображение уютного уголка для чтения. Что указать?",
+        "options": [
+          "Мебель, освещение и стиль",
+          "Только слово красиво",
+          "Только имя файла",
+          "Попросить диван сделать селфи"
+        ]
+      },
+      "he": {
+        "stem": "רוצים תמונה של פינת קריאה נעימה. מה לציין?",
+        "options": [
+          "ריהוט, תאורה וסגנון",
+          "רק את המילה יפה",
+          "רק שם קובץ",
+          "לבקש מהספה לצלם סלפי"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B30",
+    "competency": "visual",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You want to show the steps of recycling. Which visual fits?",
+        "options": [
+          "Flowchart with arrows",
+          "Unrelated landscape",
+          "A single decorative symbol",
+          "A dancing rubbish bin"
+        ]
+      },
+      "ru": {
+        "stem": "Нужно показать этапы переработки отходов. Что подходит?",
+        "options": [
+          "Блок-схема со стрелками",
+          "Посторонний пейзаж",
+          "Один декоративный символ",
+          "Танцующий мусорный бак"
+        ]
+      },
+      "he": {
+        "stem": "רוצים להציג את שלבי המיחזור. מה מתאים?",
+        "options": [
+          "תרשים זרימה עם חצים",
+          "נוף לא קשור",
+          "סמל דקורטיבי יחיד",
+          "פח אשפה רוקד"
+        ]
+      }
+    }
+  }
+]
