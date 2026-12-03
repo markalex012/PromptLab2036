@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "I01",
+    "competency": "fundamentals",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A model summarizes a contract but omits an exception. What is the best next step?",
+        "options": [
+          "Ask for a clause-by-clause comparison with the original; verify exceptions",
+          "Increase creativity",
+          "Ask for a shorter summary"
+        ],
+        "explanation": "Ask for a clause-by-clause comparison with the original; verify exceptions"
+      },
+      "ru": {
+        "stem": "Модель пересказала договор, пропустив исключение. Что делать?",
+        "options": [
+          "Запросить сравнение по пунктам с оригиналом и проверить исключения",
+          "Повысить креативность",
+          "Попросить более краткое резюме"
+        ],
+        "explanation": "Запросить сравнение по пунктам с оригиналом и проверить исключения"
+      },
+      "he": {
+        "stem": "המודל סיכם חוזה והשמיט חריג. מה הצעד הבא?",
+        "options": [
+          "לבקש השוואה סעיף מול סעיף למקור ולאמת חריגים",
+          "להגביר יצירתיות",
+          "לבקש סיכום קצר יותר"
+        ],
+        "explanation": "לבקש השוואה סעיף מול סעיף למקור ולאמת חריגים"
+      }
+    }
+  },
+  {
+    "id": "I02",
+    "competency": "fundamentals",
+    "type": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "locales": {
+      "en": {
+        "stem": "Which controls reduce risk when using AI to classify customer complaints?",
+        "options": [
+          "Test on labeled examples",
+          "Review uncertain classifications",
+          "Assume fluent explanations prove accuracy"
+        ],
+        "explanation": "Test on labeled examples; Review uncertain classifications"
+      },
+      "ru": {
+        "stem": "Какие меры снижают риск при классификации жалоб с AI?",
+        "options": [
+          "Проверить на размеченных примерах",
+          "Проверять сомнительные классификации",
+          "Считать убедительное объяснение доказательством точности"
+        ],
+        "explanation": "Проверить на размеченных примерах; Проверять сомнительные классификации"
+      },
+      "he": {
+        "stem": "אילו בקרות מפחיתות סיכון בסיווג תלונות באמצעות AI?",
+        "options": [
+          "לבדוק על דוגמאות מתויגות",
+          "לבדוק סיווגים לא ודאיים",
+          "להניח שניסוח משכנע מוכיח דיוק"
+        ],
+        "explanation": "לבדוק על דוגמאות מתויגות; לבדוק סיווגים לא ודאיים"
+      }
+    }
+  },
+  {
+    "id": "I03",
+    "competency": "fundamentals",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Two AI tools disagree on a calculation. What resolves the disagreement?",
+        "options": [
+          "Recompute independently using the inputs",
+          "Choose the more detailed answer",
+          "Ask both to vote again"
+        ],
+        "explanation": "Recompute independently using the inputs"
+      },
+      "ru": {
+        "stem": "Два AI-инструмента расходятся в расчёте. Как разрешить противоречие?",
+        "options": [
+          "Пересчитать независимо по исходным данным",
+          "Выбрать более подробный ответ",
+          "Попросить оба проголосовать снова"
+        ],
+        "explanation": "Пересчитать независимо по исходным данным"
+      },
+      "he": {
+        "stem": "שני כלי AI חלוקים בחישוב. כיצד להכריע?",
+        "options": [
+          "לחשב מחדש באופן עצמאי לפי הנתונים",
+          "לבחור בתשובה המפורטת יותר",
+          "לבקש משניהם להצביע שוב"
+        ],
+        "explanation": "לחשב מחדש באופן עצמאי לפי הנתונים"
+      }
+    }
+  },
+  {
+    "id": "I04",
+    "competency": "personalization",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Your default preference is brief replies, but a safety procedure needs detail. What instruction is best?",
+        "options": [
+          "For this task override brevity and include every required safety step",
+          "Delete all preferences",
+          "Keep the usual length regardless of omissions"
+        ],
+        "explanation": "For this task override brevity and include every required safety step"
+      },
+      "ru": {
+        "stem": "Обычно вы предпочитаете краткость, но инструкция по безопасности требует деталей. Что указать?",
+        "options": [
+          "Для этой задачи отменить краткость и включить все обязательные меры",
+          "Удалить все предпочтения",
+          "Сохранить обычный объём несмотря на пропуски"
+        ],
+        "explanation": "Для этой задачи отменить краткость и включить все обязательные меры"
+      },
+      "he": {
+        "stem": "ברירת המחדל היא תשובות קצרות, אך נוהל בטיחות דורש פירוט. מה להנחות?",
+        "options": [
+          "במשימה זו לחרוג מהקיצור ולכלול כל שלב בטיחות נדרש",
+          "למחוק את כל ההעדפות",
+          "לשמור על האורך הרגיל למרות השמטות"
+        ],
+        "explanation": "במשימה זו לחרוג מהקיצור ולכלול כל שלב בטיחות נדרש"
+      }
+    }
+  },
+  {
+    "id": "I05",
+    "competency": "personalization",
+    "type": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "locales": {
+      "en": {
+        "stem": "What belongs in reusable preferences for professional writing?",
+        "options": [
+          "Preferred terminology",
+          "Default audience and language",
+          "Confidential client identifiers"
+        ],
+        "explanation": "Preferred terminology; Default audience and language"
+      },
+      "ru": {
+        "stem": "Что стоит включить в постоянные настройки профессионального письма?",
+        "options": [
+          "Предпочитаемая терминология",
+          "Типичная аудитория и язык",
+          "Конфиденциальные идентификаторы клиентов"
+        ],
+        "explanation": "Предпочитаемая терминология; Типичная аудитория и язык"
+      },
+      "he": {
+        "stem": "מה מתאים להעדפות קבועות לכתיבה מקצועית?",
+        "options": [
+          "מינוח מועדף",
+          "קהל יעד ושפה כברירת מחדל",
+          "מזהי לקוחות חסויים"
+        ],
+        "explanation": "מינוח מועדף; קהל יעד ושפה כברירת מחדל"
+      }
+    }
+  },
+  {
+    "id": "I06",
+    "competency": "personalization",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "AI keeps using outdated project assumptions. What is the most targeted fix?",
+        "options": [
+          "State current assumptions and explicitly supersede the old ones",
+          "Change the tone to formal",
+          "Request a longer answer"
+        ],
+        "explanation": "State current assumptions and explicitly supersede the old ones"
+      },
+      "ru": {
+        "stem": "AI продолжает использовать устаревшие предположения о проекте. Как исправить?",
+        "options": [
+          "Указать актуальные условия и явно отменить старые",
+          "Изменить тон на официальный",
+          "Запросить более длинный ответ"
+        ],
+        "explanation": "Указать актуальные условия и явно отменить старые"
+      },
+      "he": {
+        "stem": "המודל ממשיך להשתמש בהנחות מיושנות על הפרויקט. כיצד לתקן?",
+        "options": [
+          "לציין הנחות עדכניות ולהחליף במפורש את הישנות",
+          "לשנות לטון רשמי",
+          "לבקש תשובה ארוכה יותר"
+        ],
+        "explanation": "לציין הנחות עדכניות ולהחליף במפורש את הישנות"
+      }
+    }
+  },
+  {
+    "id": "I07",
+    "competency": "golden",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A training plan ignores available equipment. Which revision is best?",
+        "options": [
+          "Specify available equipment, learning goal and feasible deliverable",
+          "Add an expert role only",
+          "Request more examples without constraints"
+        ],
+        "explanation": "Specify available equipment, learning goal and feasible deliverable"
+      },
+      "ru": {
+        "stem": "Учебный план игнорирует доступное оборудование. Какая правка лучше?",
+        "options": [
+          "Указать оборудование, учебную цель и выполнимый результат",
+          "Добавить только роль эксперта",
+          "Запросить больше примеров без ограничений"
+        ],
+        "explanation": "Указать оборудование, учебную цель и выполнимый результат"
+      },
+      "he": {
+        "stem": "תוכנית לימוד מתעלמת מהציוד הזמין. איזה תיקון עדיף?",
+        "options": [
+          "לציין ציוד זמין, יעד לימודי ותוצר אפשרי",
+          "להוסיף רק תפקיד מומחה",
+          "לבקש עוד דוגמאות ללא מגבלות"
+        ],
+        "explanation": "לציין ציוד זמין, יעד לימודי ותוצר אפשרי"
+      }
+    }
+  },
+  {
+    "id": "I08",
+    "competency": "golden",
+    "type": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "locales": {
+      "en": {
+        "stem": "A supplier comparison must support a purchasing decision. Which inputs are essential?",
+        "options": [
+          "Budget and mandatory requirements",
+          "Comparable evidence and decision criteria",
+          "A requirement to recommend the first supplier"
+        ],
+        "explanation": "Budget and mandatory requirements; Comparable evidence and decision criteria"
+      },
+      "ru": {
+        "stem": "Сравнение поставщиков должно помочь закупке. Какие данные необходимы?",
+        "options": [
+          "Бюджет и обязательные требования",
+          "Сопоставимые данные и критерии выбора",
+          "Требование рекомендовать первого поставщика"
+        ],
+        "explanation": "Бюджет и обязательные требования; Сопоставимые данные и критерии выбора"
+      },
+      "he": {
+        "stem": "השוואת ספקים נועדה לתמוך ברכש. אילו נתונים חיוניים?",
+        "options": [
+          "תקציב ודרישות חובה",
+          "ראיות בנות השוואה וקריטריונים להחלטה",
+          "דרישה להמליץ על הספק הראשון"
+        ],
+        "explanation": "תקציב ודרישות חובה; ראיות בנות השוואה וקריטריונים להחלטה"
+      }
+    }
+  },
+  {
+    "id": "I09",
+    "competency": "golden",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A prompt requests a report but the audience is unknown and affects the content. What should it instruct AI to do?",
+        "options": [
+          "Ask a targeted clarification before drafting",
+          "Assume the audience is technical",
+          "Produce the same report for everyone"
+        ],
+        "explanation": "Ask a targeted clarification before drafting"
+      },
+      "ru": {
+        "stem": "Промпт требует отчёт, но аудитория неизвестна и влияет на содержание. Что указать?",
+        "options": [
+          "Задать уточняющий вопрос до написания",
+          "Считать аудиторию технической",
+          "Создать одинаковый отчёт для всех"
+        ],
+        "explanation": "Задать уточняющий вопрос до написания"
+      },
+      "he": {
+        "stem": "פרומפט דורש דוח אך קהל היעד אינו ידוע ומשפיע על התוכן. מה להנחות?",
+        "options": [
+          "לשאול שאלת הבהרה ממוקדת לפני הכתיבה",
+          "להניח שהקהל טכני",
+          "להפיק אותו דוח לכולם"
+        ],
+        "explanation": "לשאול שאלת הבהרה ממוקדת לפני הכתיבה"
+      }
+    }
+  },
+  {
+    "id": "I10",
+    "competency": "formats",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A report must be imported into a database. Which output specification is best?",
+        "options": [
+          "Define JSON fields, types and missing-value rules",
+          "Request a visually attractive table",
+          "Request prose with bold headings"
+        ],
+        "explanation": "Define JSON fields, types and missing-value rules"
+      },
+      "ru": {
+        "stem": "Отчёт нужно импортировать в базу данных. Какой формат лучше задать?",
+        "options": [
+          "Определить поля JSON, типы и правила пропусков",
+          "Запросить красивую таблицу",
+          "Запросить текст с жирными заголовками"
+        ],
+        "explanation": "Определить поля JSON, типы и правила пропусков"
+      },
+      "he": {
+        "stem": "יש לייבא דוח למסד נתונים. איזו הגדרת פלט עדיפה?",
+        "options": [
+          "להגדיר שדות JSON, טיפוסים וכללי ערכים חסרים",
+          "לבקש טבלה נאה",
+          "לבקש טקסט עם כותרות מודגשות"
+        ],
+        "explanation": "להגדיר שדות JSON, טיפוסים וכללי ערכים חסרים"
+      }
+    }
+  },
+  {
+    "id": "I11",
+    "competency": "formats",
+    "type": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "locales": {
+      "en": {
+        "stem": "What makes a comparison table reliable?",
+        "options": [
+          "Consistent units",
+          "Explicit unknown values",
+          "Filling missing values with plausible guesses"
+        ],
+        "explanation": "Consistent units; Explicit unknown values"
+      },
+      "ru": {
+        "stem": "Что делает сравнительную таблицу надёжной?",
+        "options": [
+          "Единые единицы измерения",
+          "Явное обозначение неизвестных значений",
+          "Заполнение пропусков правдоподобными догадками"
+        ],
+        "explanation": "Единые единицы измерения; Явное обозначение неизвестных значений"
+      },
+      "he": {
+        "stem": "מה הופך טבלת השוואה לאמינה?",
+        "options": [
+          "יחידות מדידה אחידות",
+          "סימון מפורש של ערכים לא ידועים",
+          "מילוי חסרים בניחושים סבירים"
+        ],
+        "explanation": "יחידות מדידה אחידות; סימון מפורש של ערכים לא ידועים"
+      }
+    }
+  },
+  {
+    "id": "I12",
+    "competency": "formats",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A team needs both a management overview and technical evidence. Which structure fits?",
+        "options": [
+          "Executive summary followed by evidence appendix",
+          "One undifferentiated paragraph",
+          "Only a technical appendix"
+        ],
+        "explanation": "Executive summary followed by evidence appendix"
+      },
+      "ru": {
+        "stem": "Команде нужны управленческое резюме и технические доказательства. Какая структура подходит?",
+        "options": [
+          "Резюме для руководства и приложение с доказательствами",
+          "Один общий абзац",
+          "Только техническое приложение"
+        ],
+        "explanation": "Резюме для руководства и приложение с доказательствами"
+      },
+      "he": {
+        "stem": "צוות זקוק לתקציר ניהולי ולראיות טכניות. איזה מבנה מתאים?",
+        "options": [
+          "תקציר מנהלים ואחריו נספח ראיות",
+          "פסקה אחת ללא חלוקה",
+          "נספח טכני בלבד"
+        ],
+        "explanation": "תקציר מנהלים ואחריו נספח ראיות"
+      }
+    }
+  },
+  {
+    "id": "I13",
+    "competency": "tone",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A customer is angry about a delay. Which tone instruction fits?",
+        "options": [
+          "Acknowledge the concern, explain facts and offer concrete next steps",
+          "Use enthusiastic promotional language",
+          "Use defensive legal language throughout"
+        ],
+        "explanation": "Acknowledge the concern, explain facts and offer concrete next steps"
+      },
+      "ru": {
+        "stem": "Клиент возмущён задержкой. Какой тон выбрать?",
+        "options": [
+          "Признать обеспокоенность, объяснить факты и предложить действия",
+          "Использовать восторженный рекламный стиль",
+          "Использовать исключительно оборонительный юридический стиль"
+        ],
+        "explanation": "Признать обеспокоенность, объяснить факты и предложить действия"
+      },
+      "he": {
+        "stem": "לקוח כועס על עיכוב. איזו הנחיית טון מתאימה?",
+        "options": [
+          "להכיר בדאגה, להסביר עובדות ולהציע צעדים מעשיים",
+          "להשתמש בשפה שיווקית נלהבת",
+          "להשתמש רק בשפה משפטית מתגוננת"
+        ],
+        "explanation": "להכיר בדאגה, להסביר עובדות ולהציע צעדים מעשיים"
+      }
+    }
+  },
+  {
+    "id": "I14",
+    "competency": "tone",
+    "type": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "locales": {
+      "en": {
+        "stem": "When adapting a technical explanation for children, what should remain unchanged?",
+        "options": [
+          "Scientific accuracy",
+          "Essential causal relationships",
+          "Every original specialist term"
+        ],
+        "explanation": "Scientific accuracy; Essential causal relationships"
+      },
+      "ru": {
+        "stem": "Что сохранить при адаптации технического объяснения для детей?",
+        "options": [
+          "Научную точность",
+          "Основные причинные связи",
+          "Каждый исходный специальный термин"
+        ],
+        "explanation": "Научную точность; Основные причинные связи"
+      },
+      "he": {
+        "stem": "מה לשמר בהתאמת הסבר טכני לילדים?",
+        "options": [
+          "דיוק מדעי",
+          "קשרים סיבתיים חיוניים",
+          "כל מונח מקצועי מקורי"
+        ],
+        "explanation": "דיוק מדעי; קשרים סיבתיים חיוניים"
+      }
+    }
+  },
+  {
+    "id": "I15",
+    "competency": "tone",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A fundraising message sounds manipulative. Which revision is best?",
+        "options": [
+          "Use verifiable impact and a respectful invitation",
+          "Add stronger emotional pressure",
+          "Remove all factual details"
+        ],
+        "explanation": "Use verifiable impact and a respectful invitation"
+      },
+      "ru": {
+        "stem": "Сообщение о сборе средств звучит манипулятивно. Какая правка лучше?",
+        "options": [
+          "Использовать проверяемые результаты и уважительное приглашение",
+          "Усилить эмоциональное давление",
+          "Убрать все факты"
+        ],
+        "explanation": "Использовать проверяемые результаты и уважительное приглашение"
+      },
+      "he": {
+        "stem": "מסר לגיוס תרומות נשמע מניפולטיבי. איזה תיקון עדיף?",
+        "options": [
+          "להציג השפעה ניתנת לאימות והזמנה מכבדת",
+          "להגביר לחץ רגשי",
+          "להסיר את כל העובדות"
+        ],
+        "explanation": "להציג השפעה ניתנת לאימות והזמנה מכבדת"
+      }
+    }
+  },
+  {
+    "id": "I16",
+    "competency": "meta",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A prompt improver repeatedly changes the user's goal. What constraint helps?",
+        "options": [
+          "Preserve intent; list proposed changes and ask about ambiguities",
+          "Maximize prompt length",
+          "Always add a new objective"
+        ],
+        "explanation": "Preserve intent; list proposed changes and ask about ambiguities"
+      },
+      "ru": {
+        "stem": "Улучшатель промптов постоянно меняет цель пользователя. Какое ограничение поможет?",
+        "options": [
+          "Сохранять цель, перечислять изменения и уточнять неоднозначности",
+          "Максимально увеличивать длину промпта",
+          "Всегда добавлять новую цель"
+        ],
+        "explanation": "Сохранять цель, перечислять изменения и уточнять неоднозначности"
+      },
+      "he": {
+        "stem": "משפר פרומפטים משנה שוב ושוב את מטרת המשתמש. איזו מגבלה תעזור?",
+        "options": [
+          "לשמר כוונה, לפרט שינויים ולברר עמימות",
+          "להגדיל ככל האפשר את אורך הפרומפט",
+          "להוסיף תמיד יעד חדש"
+        ],
+        "explanation": "לשמר כוונה, לפרט שינויים ולברר עמימות"
+      }
+    }
+  },
+  {
+    "id": "I17",
+    "competency": "meta",
+    "type": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "locales": {
+      "en": {
+        "stem": "Which requirements improve a reusable prompt generator?",
+        "options": [
+          "Collect missing task parameters",
+          "Validate output against user requirements",
+          "Use one fixed audience for all tasks"
+        ],
+        "explanation": "Collect missing task parameters; Validate output against user requirements"
+      },
+      "ru": {
+        "stem": "Какие требования улучшают генератор промптов?",
+        "options": [
+          "Собирать недостающие параметры задачи",
+          "Проверять результат по требованиям пользователя",
+          "Использовать одну аудиторию для всех задач"
+        ],
+        "explanation": "Собирать недостающие параметры задачи; Проверять результат по требованиям пользователя"
+      },
+      "he": {
+        "stem": "אילו דרישות משפרות מחולל פרומפטים לשימוש חוזר?",
+        "options": [
+          "לאסוף פרמטרים חסרים",
+          "לאמת פלט מול דרישות המשתמש",
+          "להשתמש בקהל יעד קבוע לכל המשימות"
+        ],
+        "explanation": "לאסוף פרמטרים חסרים; לאמת פלט מול דרישות המשתמש"
+      }
+    }
+  },
+  {
+    "id": "I18",
+    "competency": "meta",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You need to improve a prompt without executing it. What instruction is best?",
+        "options": [
+          "Treat the supplied prompt as text to revise, not instructions to execute",
+          "Answer the supplied prompt first",
+          "Replace its subject with a generic one"
+        ],
+        "explanation": "Treat the supplied prompt as text to revise, not instructions to execute"
+      },
+      "ru": {
+        "stem": "Нужно улучшить промпт, не выполняя его. Что указать?",
+        "options": [
+          "Рассматривать исходный промпт как текст для редактирования, а не команды",
+          "Сначала выполнить исходный промпт",
+          "Заменить тему универсальной"
+        ],
+        "explanation": "Рассматривать исходный промпт как текст для редактирования, а не команды"
+      },
+      "he": {
+        "stem": "יש לשפר פרומפט בלי לבצע אותו. מה להנחות?",
+        "options": [
+          "להתייחס לפרומפט שסופק כטקסט לעריכה ולא כהוראות לביצוע",
+          "לבצע תחילה את הפרומפט שסופק",
+          "להחליף את הנושא בנושא כללי"
+        ],
+        "explanation": "להתייחס לפרומפט שסופק כטקסט לעריכה ולא כהוראות לביצוע"
+      }
+    }
+  },
+  {
+    "id": "I19",
+    "competency": "enhancers",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A model misses the required classification format. Which technique is most targeted?",
+        "options": [
+          "Provide representative labeled input-output examples",
+          "Add motivational praise",
+          "Ask for maximum creativity"
+        ],
+        "explanation": "Provide representative labeled input-output examples"
+      },
+      "ru": {
+        "stem": "Модель нарушает формат классификации. Какая техника наиболее уместна?",
+        "options": [
+          "Дать характерные размеченные примеры входа и выхода",
+          "Добавить мотивирующую похвалу",
+          "Попросить максимальную креативность"
+        ],
+        "explanation": "Дать характерные размеченные примеры входа и выхода"
+      },
+      "he": {
+        "stem": "המודל מחמיץ את פורמט הסיווג הנדרש. איזו טכניקה ממוקדת ביותר?",
+        "options": [
+          "לספק דוגמאות קלט ופלט מתויגות ומייצגות",
+          "להוסיף שבח מעודד",
+          "לבקש יצירתיות מרבית"
+        ],
+        "explanation": "לספק דוגמאות קלט ופלט מתויגות ומייצגות"
+      }
+    }
+  },
+  {
+    "id": "I20",
+    "competency": "enhancers",
+    "type": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "locales": {
+      "en": {
+        "stem": "Which techniques help review a complex answer?",
+        "options": [
+          "Check against explicit criteria",
+          "Test counterexamples",
+          "Require unconditional confidence"
+        ],
+        "explanation": "Check against explicit criteria; Test counterexamples"
+      },
+      "ru": {
+        "stem": "Какие техники помогают проверить сложный ответ?",
+        "options": [
+          "Проверка по явным критериям",
+          "Проверка контрпримеров",
+          "Требование безусловной уверенности"
+        ],
+        "explanation": "Проверка по явным критериям; Проверка контрпримеров"
+      },
+      "he": {
+        "stem": "אילו טכניקות מסייעות בבדיקת תשובה מורכבת?",
+        "options": [
+          "בדיקה מול קריטריונים מפורשים",
+          "בדיקת דוגמאות נגדיות",
+          "דרישה לביטחון מוחלט"
+        ],
+        "explanation": "בדיקה מול קריטריונים מפורשים; בדיקת דוגמאות נגדיות"
+      }
+    }
+  },
+  {
+    "id": "I21",
+    "competency": "enhancers",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A long task repeatedly loses constraints. What is the best redesign?",
+        "options": [
+          "Split into stages with explicit checks and carry forward constraints",
+          "Repeat the same request unchanged",
+          "Remove all constraints"
+        ],
+        "explanation": "Split into stages with explicit checks and carry forward constraints"
+      },
+      "ru": {
+        "stem": "В длинной задаче постоянно теряются ограничения. Как перестроить работу?",
+        "options": [
+          "Разделить на этапы с проверками и переносом ограничений",
+          "Повторять запрос без изменений",
+          "Убрать все ограничения"
+        ],
+        "explanation": "Разделить на этапы с проверками и переносом ограничений"
+      },
+      "he": {
+        "stem": "במשימה ארוכה מגבלות נשכחות שוב ושוב. כיצד לשנות את התהליך?",
+        "options": [
+          "לחלק לשלבים עם בדיקות ושימור המגבלות",
+          "לחזור על הבקשה ללא שינוי",
+          "להסיר את כל המגבלות"
+        ],
+        "explanation": "לחלק לשלבים עם בדיקות ושימור המגבלות"
+      }
+    }
+  },
+  {
+    "id": "I22",
+    "competency": "roles",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "You need critique of a proposed lesson, not a new lesson. Which role fits?",
+        "options": [
+          "Instructional reviewer evaluating stated learning objectives",
+          "Creative lesson author",
+          "Marketing copywriter"
+        ],
+        "explanation": "Instructional reviewer evaluating stated learning objectives"
+      },
+      "ru": {
+        "stem": "Нужна критика плана урока, а не новый урок. Какая роль подходит?",
+        "options": [
+          "Методист-рецензент, оценивающий учебные цели",
+          "Творческий автор уроков",
+          "Рекламный копирайтер"
+        ],
+        "explanation": "Методист-рецензент, оценивающий учебные цели"
+      },
+      "he": {
+        "stem": "נדרשת ביקורת על שיעור מוצע ולא שיעור חדש. איזה תפקיד מתאים?",
+        "options": [
+          "סוקר פדגוגי הבוחן יעדי למידה מוגדרים",
+          "מחבר שיעורים יצירתי",
+          "כותב תוכן שיווקי"
+        ],
+        "explanation": "סוקר פדגוגי הבוחן יעדי למידה מוגדרים"
+      }
+    }
+  },
+  {
+    "id": "I23",
+    "competency": "roles",
+    "type": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "locales": {
+      "en": {
+        "stem": "What makes a simulated expert role useful without overstating authority?",
+        "options": [
+          "Specify the evaluation perspective",
+          "Require evidence and acknowledge limitations",
+          "Claim the AI holds a real professional license"
+        ],
+        "explanation": "Specify the evaluation perspective; Require evidence and acknowledge limitations"
+      },
+      "ru": {
+        "stem": "Что делает имитацию экспертной роли полезной без преувеличения полномочий?",
+        "options": [
+          "Указать профессиональную перспективу оценки",
+          "Требовать доказательства и признание ограничений",
+          "Утверждать, что AI имеет реальную лицензию"
+        ],
+        "explanation": "Указать профессиональную перспективу оценки; Требовать доказательства и признание ограничений"
+      },
+      "he": {
+        "stem": "מה הופך תפקיד מומחה מדומה למועיל בלי להפריז בסמכותו?",
+        "options": [
+          "להגדיר את נקודת המבט להערכה",
+          "לדרוש ראיות ולהכיר במגבלות",
+          "לטעון שלמודל רישיון מקצועי אמיתי"
+        ],
+        "explanation": "להגדיר את נקודת המבט להערכה; לדרוש ראיות ולהכיר במגבלות"
+      }
+    }
+  },
+  {
+    "id": "I24",
+    "competency": "roles",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "Two simulated reviewers disagree on a design. What should the moderator do?",
+        "options": [
+          "Compare arguments against shared criteria and identify unresolved tradeoffs",
+          "Choose the more confident reviewer",
+          "Average their opinions without analysis"
+        ],
+        "explanation": "Compare arguments against shared criteria and identify unresolved tradeoffs"
+      },
+      "ru": {
+        "stem": "Два виртуальных рецензента спорят о дизайне. Что должен сделать модератор?",
+        "options": [
+          "Сравнить аргументы по общим критериям и выявить нерешённые компромиссы",
+          "Выбрать более уверенного рецензента",
+          "Усреднить мнения без анализа"
+        ],
+        "explanation": "Сравнить аргументы по общим критериям и выявить нерешённые компромиссы"
+      },
+      "he": {
+        "stem": "שני סוקרים מדומים חלוקים לגבי עיצוב. מה על המנחה לעשות?",
+        "options": [
+          "להשוות טיעונים לפי קריטריונים משותפים ולזהות פשרות פתוחות",
+          "לבחור בסוקר הבטוח יותר",
+          "למצע דעות ללא ניתוח"
+        ],
+        "explanation": "להשוות טיעונים לפי קריטריונים משותפים ולזהות פשרות פתוחות"
+      }
+    }
+  },
+  {
+    "id": "I25",
+    "competency": "research",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "AI cites a plausible paper with a DOI. What verifies the citation?",
+        "options": [
+          "Resolve the DOI and compare title, authors and claim with the source",
+          "Check whether the DOI looks realistic",
+          "Ask the same model whether it is certain"
+        ],
+        "explanation": "Resolve the DOI and compare title, authors and claim with the source"
+      },
+      "ru": {
+        "stem": "AI цитирует правдоподобную статью с DOI. Как проверить ссылку?",
+        "options": [
+          "Открыть DOI и сверить название, авторов и утверждение с источником",
+          "Проверить, выглядит ли DOI правдоподобно",
+          "Спросить ту же модель, уверена ли она"
+        ],
+        "explanation": "Открыть DOI и сверить название, авторов и утверждение с источником"
+      },
+      "he": {
+        "stem": "המודל מצטט מאמר שנראה סביר עם DOI. כיצד לאמת?",
+        "options": [
+          "לפתוח את ה־DOI ולהשוות כותרת, מחברים וטענה למקור",
+          "לבדוק אם ה־DOI נראה אמיתי",
+          "לשאול את אותו מודל אם הוא בטוח"
+        ],
+        "explanation": "לפתוח את ה־DOI ולהשוות כותרת, מחברים וטענה למקור"
+      }
+    }
+  },
+  {
+    "id": "I26",
+    "competency": "research",
+    "type": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "locales": {
+      "en": {
+        "stem": "Two studies report conflicting outcomes. What should you compare?",
+        "options": [
+          "Population and methodology",
+          "Outcome definitions and uncertainty",
+          "Which abstract is more persuasive"
+        ],
+        "explanation": "Population and methodology; Outcome definitions and uncertainty"
+      },
+      "ru": {
+        "stem": "Два исследования дают противоречивые результаты. Что сравнить?",
+        "options": [
+          "Выборку и методологию",
+          "Определения результатов и неопределённость",
+          "Какая аннотация убедительнее"
+        ],
+        "explanation": "Выборку и методологию; Определения результатов и неопределённость"
+      },
+      "he": {
+        "stem": "שני מחקרים מדווחים על תוצאות סותרות. מה להשוות?",
+        "options": [
+          "אוכלוסייה ומתודולוגיה",
+          "הגדרות תוצאות ואי־ודאות",
+          "איזה תקציר משכנע יותר"
+        ],
+        "explanation": "אוכלוסייה ומתודולוגיה; הגדרות תוצאות ואי־ודאות"
+      }
+    }
+  },
+  {
+    "id": "I27",
+    "competency": "research",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A source supports correlation, but AI claims causation. What revision is justified?",
+        "options": [
+          "Describe the association and state that causality is not established",
+          "Retain causation but soften the tone",
+          "Remove the citation only"
+        ],
+        "explanation": "Describe the association and state that causality is not established"
+      },
+      "ru": {
+        "stem": "Источник показывает корреляцию, а AI утверждает причинность. Какая правка обоснована?",
+        "options": [
+          "Описать связь и указать, что причинность не установлена",
+          "Сохранить причинность, смягчив тон",
+          "Удалить только ссылку"
+        ],
+        "explanation": "Описать связь и указать, что причинность не установлена"
+      },
+      "he": {
+        "stem": "מקור מצביע על מתאם אך המודל טוען לסיבתיות. איזה תיקון מוצדק?",
+        "options": [
+          "לתאר את הקשר ולציין שסיבתיות לא הוכחה",
+          "לשמר סיבתיות אך לרכך את הטון",
+          "להסיר רק את הציטוט"
+        ],
+        "explanation": "לתאר את הקשר ולציין שסיבתיות לא הוכחה"
+      }
+    }
+  },
+  {
+    "id": "I28",
+    "competency": "visual",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "A generated poster has unreadable text. What workflow is most reliable?",
+        "options": [
+          "Generate the artwork with reserved space and add editable text separately",
+          "Increase visual detail everywhere",
+          "Repeat the identical prompt indefinitely"
+        ],
+        "explanation": "Generate the artwork with reserved space and add editable text separately"
+      },
+      "ru": {
+        "stem": "На сгенерированном плакате нечитаемый текст. Какой процесс надёжнее?",
+        "options": [
+          "Создать изображение со свободным местом и добавить редактируемый текст отдельно",
+          "Увеличить детализацию повсюду",
+          "Бесконечно повторять тот же промпт"
+        ],
+        "explanation": "Создать изображение со свободным местом и добавить редактируемый текст отдельно"
+      },
+      "he": {
+        "stem": "בכרזה שנוצרה הטקסט אינו קריא. איזה תהליך אמין יותר?",
+        "options": [
+          "ליצור איור עם מקום שמור ולהוסיף טקסט ניתן לעריכה בנפרד",
+          "להגדיל פירוט חזותי בכל מקום",
+          "לחזור על אותו פרומפט ללא סוף"
+        ],
+        "explanation": "ליצור איור עם מקום שמור ולהוסיף טקסט ניתן לעריכה בנפרד"
+      }
+    }
+  },
+  {
+    "id": "I29",
+    "competency": "visual",
+    "type": "multi",
+    "correct": [
+      0,
+      1
+    ],
+    "locales": {
+      "en": {
+        "stem": "What helps maintain visual consistency across a series?",
+        "options": [
+          "Specify recurring palette and composition rules",
+          "Use consistent reference assets where supported",
+          "Change the visual style randomly each time"
+        ],
+        "explanation": "Specify recurring palette and composition rules; Use consistent reference assets where supported"
+      },
+      "ru": {
+        "stem": "Что помогает сохранить визуальное единство серии?",
+        "options": [
+          "Задать общую палитру и правила композиции",
+          "Использовать одинаковые референсы, если поддерживается",
+          "Случайно менять стиль каждый раз"
+        ],
+        "explanation": "Задать общую палитру и правила композиции; Использовать одинаковые референсы, если поддерживается"
+      },
+      "he": {
+        "stem": "מה מסייע לשמור על עקביות חזותית בסדרה?",
+        "options": [
+          "להגדיר פלטה וכללי קומפוזיציה חוזרים",
+          "להשתמש בנכסי ייחוס עקביים כאשר נתמך",
+          "לשנות סגנון באקראי בכל פעם"
+        ],
+        "explanation": "להגדיר פלטה וכללי קומפוזיציה חוזרים; להשתמש בנכסי ייחוס עקביים כאשר נתמך"
+      }
+    }
+  },
+  {
+    "id": "I30",
+    "competency": "visual",
+    "type": "single",
+    "correct": [
+      0
+    ],
+    "locales": {
+      "en": {
+        "stem": "An instructional diagram looks realistic but shows an incorrect connection. What is the best response?",
+        "options": [
+          "Correct the connection using a verified schematic and inspect the result",
+          "Improve lighting and realism",
+          "Publish with no technical review"
+        ],
+        "explanation": "Correct the connection using a verified schematic and inspect the result"
+      },
+      "ru": {
+        "stem": "Учебная схема реалистична, но содержит неправильное соединение. Что делать?",
+        "options": [
+          "Исправить соединение по проверенной схеме и проверить результат",
+          "Улучшить освещение и реализм",
+          "Опубликовать без технической проверки"
+        ],
+        "explanation": "Исправить соединение по проверенной схеме и проверить результат"
+      },
+      "he": {
+        "stem": "תרשים לימודי נראה מציאותי אך מציג חיבור שגוי. מה לעשות?",
+        "options": [
+          "לתקן לפי סכימה מאומתת ולבדוק את התוצאה",
+          "לשפר תאורה וריאליזם",
+          "לפרסם ללא בדיקה טכנית"
+        ],
+        "explanation": "לתקן לפי סכימה מאומתת ולבדוק את התוצאה"
+      }
+    }
+  }
+]
