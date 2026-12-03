@@ -673,31 +673,31 @@
       0
     ],
     "locales": {
-      "en": {
-        "stem": "AI gives a vague exercise plan. What instruction helps?",
+      "ru": {
+        "stem": "Вы попросили ИИ составить программу утренней зарядки дома. Он ответил: «Делайте упражнения каждый день». Как уточнить запрос?",
         "options": [
-          "Include duration and concrete actions",
-          "Use more adjectives",
-          "Make the title bigger",
-          "Threaten the dumbbells"
+          "Укажи упражнения, число повторений и длительность зарядки",
+          "Предложи больше упражнений без указания нагрузки",
+          "Объясни пользу ежедневной зарядки",
+          "Составь программу, в которой тренируется будильник, а я сплю"
         ]
       },
-      "ru": {
-        "stem": "ИИ дал расплывчатый план упражнений. Что добавить?",
+      "en": {
+        "stem": "You asked AI for a morning workout at home. It replied: “Exercise every day.” How should you refine your request?",
         "options": [
-          "Длительность и конкретные действия",
-          "Больше прилагательных",
-          "Увеличить заголовок",
-          "Пригрозить гантелям"
+          "Specify exercises, repetitions and workout duration",
+          "Suggest more exercises without specifying intensity",
+          "Explain the benefits of daily exercise",
+          "Make a program where my alarm clock works out while I sleep"
         ]
       },
       "he": {
-        "stem": "ה-AI נתן תוכנית אימון מעורפלת. מה להוסיף?",
+        "stem": "ביקשתם מה-AI תוכנית לאימון בוקר בבית. הוא ענה: ״התאמנו מדי יום״. כיצד תחדדו את הבקשה?",
         "options": [
-          "משך ופעולות ברורות",
-          "יותר שמות תואר",
-          "כותרת גדולה יותר",
-          "לאיים על המשקולות"
+          "ציין תרגילים, מספר חזרות ומשך האימון",
+          "הצע יותר תרגילים ללא ציון העומס",
+          "הסבר את היתרונות של אימון יומי",
+          "בנה תוכנית שבה השעון המעורר מתאמן ואני ישן"
         ]
       }
     }
